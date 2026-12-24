@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Weekly report agent",
+    "description": "Click Generate report in the DSH sidebar, choose a project folder with the native picker, and immediately open a dedicated DSH session that writes a work report from file changes since that folder's last successful baseline. The first selection establishes the baseline. Reports stay local."
+  }
+}
