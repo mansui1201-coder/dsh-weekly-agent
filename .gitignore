@@ -1,0 +1,26 @@
+# Local runtime state and generated reports (may contain private project text)
+runtime/
+reports/
+state/
+examples/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Dependencies and tooling
+node_modules/
+.idea/
+.vscode/
+*.log
+
+# Archives and local packaging
+*.zip
+dist/
+build/
+
+# OS
+.DS_Store
+Thumbs.db
